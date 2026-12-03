@@ -6,7 +6,7 @@
 Instal paket Nginx dan ACL:
 
 ```bash
-sudo apt install nginx acl -y
+sudo apt install nginx -y
 sudo systemctl enable --now nginx cron
 ```
 
